@@ -67,13 +67,15 @@ No backdoors. No key escrow. No master decryption capability. If we are subpoena
 ### The four promises
 
 1. **Zero-knowledge** — We will never add a backdoor, key escrow, or decryption capability.
-2. **EU-only infrastructure** — stored in Falkenstein, Germany, under EU law. No US subprocessors.
+2. **EU-only infrastructure** — data centers in Germany and Finland, with the Netherlands coming soon, under EU law. No US infrastructure in the data path.
 3. **No telemetry** — No analytics SDKs, no crash reports unless you opt in.
 4. **Acquired? Open-sourced** — If we're ever acquired or shut down, all client apps become public domain within 30 days.
 
 ### Who we are
 
 Two brothers from Wijchen, Netherlands. We built the storage product every European SMB needs but nobody was making honestly.
+
+We build Beebeeb with AI coding agents under the founders' review; every commit is merged by a human.
 
 **Initlabs B.V.** · KvK 95157565 · Wijchen, Netherlands · Bootstrapped
 
