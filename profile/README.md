@@ -47,6 +47,7 @@ gone into building Beebeeb, not into an audit. We understand if you want an audi
 | **[web](https://github.com/beebeeb-io/web)** | Web client — encrypted file management in your browser | TypeScript |
 | **[cli](https://github.com/beebeeb-io/cli)** | `bb` — your vault from the terminal | Rust |
 | **[mobile](https://github.com/beebeeb-io/mobile)** | iOS and Android app | TypeScript |
+| **[pass](https://github.com/beebeeb-io/pass)** | Password and secrets manager — logins, notes, cards, SSH keys and server secrets, end-to-end encrypted | Rust / TypeScript / Swift |
 | **[desktop](https://github.com/beebeeb-io/desktop)** | Desktop sync for macOS, Windows, and Linux | Swift / Rust |
 | **[rclone-backend](https://github.com/beebeeb-io/rclone-backend)** | Rclone backend — mount your vault as a drive _(experimental)_ | Go |
 
