@@ -49,7 +49,6 @@ gone into building Beebeeb, not into an audit. We understand if you want an audi
 | **[mobile](https://github.com/beebeeb-io/mobile)** | iOS and Android app | TypeScript |
 | **[pass](https://github.com/beebeeb-io/pass)** | Password and secrets manager — logins, notes, cards, SSH keys and server secrets, end-to-end encrypted | Rust / TypeScript / Swift |
 | **[desktop](https://github.com/beebeeb-io/desktop)** | Desktop sync for macOS, Windows, and Linux | Swift / Rust |
-| **[rclone-backend](https://github.com/beebeeb-io/rclone-backend)** | Rclone backend — mount your vault as a drive _(experimental)_ | Go |
 
 ### How the encryption works
 
