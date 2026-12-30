@@ -48,6 +48,8 @@ gone into building Beebeeb, not into an audit. We understand if you want an audi
 | **[cli](https://github.com/beebeeb-io/cli)** | `bb` — your vault from the terminal | Rust |
 | **[mobile](https://github.com/beebeeb-io/mobile)** | iOS and Android app | TypeScript |
 | **[pass](https://github.com/beebeeb-io/pass)** | Password and secrets manager — logins, notes, cards, SSH keys and server secrets, end-to-end encrypted | Rust / TypeScript / Swift |
+| **[2fa](https://github.com/beebeeb-io/2fa)** | Codes for two-factor sign-in, on iPhone and Android, encrypted on your phone | Swift / Kotlin |
+| **[apple-kit](https://github.com/beebeeb-io/apple-kit)** | The shared look and account screens of our newer apps on iPhone and Mac | Swift |
 | **[desktop](https://github.com/beebeeb-io/desktop)** | Desktop sync for macOS, Windows, and Linux | Swift / Rust |
 
 ### How the encryption works
